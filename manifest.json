@@ -1,0 +1,13 @@
+{
+  "version_code": 5,
+  "versionCode": 5,
+  "version_name": "1.4",
+  "versionName": "1.4",
+  "apk_url": "https://github.com/poirouxmartin/tableau-de-bord-manifest/releases/download/v1.4/Tableau-de-bord-v1-4.apk",
+  "apkUrl": "https://github.com/poirouxmartin/tableau-de-bord-manifest/releases/download/v1.4/Tableau-de-bord-v1-4.apk",
+  "apk_size": 799789,
+  "apkSize": 799789,
+  "apk_sha256": "ba2f3bca35fd9be0b251278cb28446613bf515116df9fe799455c727601b49cc",
+  "apkSha256": "ba2f3bca35fd9be0b251278cb28446613bf515116df9fe799455c727601b49cc",
+  "notes": "v1.4 — Historique robuste, graphiques améliorés, thèmes, sources privées prêtes, widget. Android demandera toujours ta confirmation pour installer."
+}
